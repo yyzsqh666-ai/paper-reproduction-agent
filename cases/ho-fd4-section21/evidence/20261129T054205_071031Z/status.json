@@ -1,0 +1,11 @@
+{
+  "started_utc": "2026-11-29T05:42:05.071031+00:00",
+  "ended_utc": "2026-11-29T05:42:10.436573+00:00",
+  "elapsed_seconds": 4.702332500000011,
+  "exit_code": 0,
+  "checks_passed": true,
+  "memory_peak": "not measured",
+  "evidence_label": "[推导]",
+  "command": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe cases/ho-fd4-section21/src/run.py --config cases/ho-fd4-section21/config.json",
+  "cwd": "<PROJECT_ROOT>"
+}

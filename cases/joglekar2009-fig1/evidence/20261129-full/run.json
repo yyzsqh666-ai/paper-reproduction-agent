@@ -1,0 +1,136 @@
+{
+  "mode": "full",
+  "started_utc": "2026-11-29T05:58:53.137087+00:00",
+  "cwd": "<PROJECT_ROOT>",
+  "argv": [
+    "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+    "cases/joglekar2009-fig1/run.py",
+    "--mode",
+    "full",
+    "--out",
+    "cases/joglekar2009-fig1/evidence/20261129-full"
+  ],
+  "command": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe cases/joglekar2009-fig1/run.py --mode full --out cases/joglekar2009-fig1/evidence/20261129-full",
+  "python_executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+  "python_version": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "random_seed": null,
+  "inputs": {
+    "run.py": {
+      "bytes": 12971,
+      "sha256": "403c23651a54f6138366cf0b1f7d3770e1d07486f1499614549af9b503e4261e"
+    },
+    "config.json": {
+      "bytes": 562,
+      "sha256": "d961f5f53a9f7af4d6800ee2bdca726d4cc536dff6953be1f2933699d4124dc8"
+    },
+    "requirements-lock.txt": {
+      "bytes": 197,
+      "sha256": "cd1b553d438faf5cf0020b4d2347d2d0d7d45cb09e57bdd4cfb0dd68cb302cca"
+    },
+    "extraction.md": {
+      "bytes": 2670,
+      "sha256": "dedb57272bf3410f2838a1dd733be5616df10d202de8128b3318912bd41fb6d0"
+    },
+    "plan.md": {
+      "bytes": 4009,
+      "sha256": "32c30db3ba8afb4707beda5863ceb6fa26f0ac3f2ffbdfa33f2298d889dd47fb"
+    },
+    "verification.md": {
+      "bytes": 1994,
+      "sha256": "2e2b47b2dfe8c0322e7df3123ce36407d763cf96bd4ed1ffdddbb457d09e7e69"
+    },
+    "records/pre-run.json": {
+      "bytes": 845,
+      "sha256": "474970ac5c491e435062595ebd6e725de1e3cbf29b37d5a7859f038035ae01f6"
+    },
+    "records/source.md": {
+      "bytes": 1052,
+      "sha256": "372b9a943875e39d9d90c57672cd4042aeb89af4fc74d6a675bf3f8cab37b4bf"
+    },
+    "records/baseline/record.json": {
+      "bytes": 1089,
+      "sha256": "6919b4fd8f67b046ca1e33b2d7fd325e2d32764b046d689bf6aa1db9ca1f7358"
+    }
+  },
+  "local_source_pdf": {
+    "bytes": 136347,
+    "sha256": "e8833b693c2b00e268a5c08c6aa18a12e249466b0fcdddb73457a238b603a8de"
+  },
+  "parameters": {
+    "lambdas": [
+      -10,
+      -4.5,
+      -4.1
+    ],
+    "intervals": {
+      "smoke": 40,
+      "full": 2000
+    },
+    "edge_sample_offset": 1e-07,
+    "root_xtol": 1e-13,
+    "root_maxiter": 100,
+    "transition_bracket_max": 1e-11,
+    "shooting_rtol": 1e-11,
+    "shooting_atol": 1e-13,
+    "shooting_energy_offset": 1e-06,
+    "shooting_positions": [
+      0.02,
+      0.2,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.8,
+      0.98
+    ],
+    "tolerances": {
+      "relative_residual": 1e-11,
+      "critical_position": 1e-09,
+      "shooting_bracket_width": 5e-07,
+      "energy": 2e-08,
+      "reflection_kappa_a": 1e-10,
+      "critical_wall_amplitude": 1e-11
+    }
+  },
+  "dependencies": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "contourpy": "1.4.0",
+    "cycler": "0.12.1",
+    "fonttools": "4.68.0",
+    "kiwisolver": "1.5.1",
+    "packaging": "26.3",
+    "pillow": "13.0.0",
+    "pyparsing": "3.3.3",
+    "python-dateutil": "3.0.0",
+    "six": "1.17.0"
+  },
+  "exit_code": 0,
+  "ended_utc": "2026-11-29T05:58:59.529572+00:00",
+  "elapsed_seconds": 6.392489299999852,
+  "outputs": {
+    "checks.json": {
+      "bytes": 13426,
+      "sha256": "bed78c9090860ac327f31f251211528b5cdc4888b628ad732e542a8295d9d226"
+    },
+    "curves.csv": {
+      "bytes": 361994,
+      "sha256": "1523c3c0d7c7152e94ba9c6b2d319a1ee12729a3e36886ead42768cb5686ed8e"
+    },
+    "figure1.png": {
+      "bytes": 65514,
+      "sha256": "d35d308a5d536246e26eb5d73bba5b5f227770f0e033f67c5216db1aec751c67"
+    },
+    "stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stdout.txt": {
+      "bytes": 407,
+      "sha256": "36f8ab87c8dd1d477a33fa63628058d5f7331c5e5320e7f852765a485c74b1a4"
+    }
+  }
+}

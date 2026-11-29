@@ -1,0 +1,82 @@
+{
+  "scope": "精选证据。含绝对路径的记录使用 <PROJECT_ROOT>，报告链接适配发布目录。科学输出保留原字节。",
+  "files": [
+    {
+      "path": "cases/ho-fd4-section21/evidence/20261129T054205_071031Z/archive_audit.json",
+      "sha256": "bb81a3d03c8f1a52c3c10e892451c16f1de87a77cfcd332b922ffd37f2508fa6",
+      "bytes": 1158,
+      "original_sha256": "d830d401ec1f781b91a8b24c97699f05cd9d6cab0fb65a9997d9b7cc04565dda",
+      "modified_for_sharing": true
+    },
+    {
+      "path": "cases/ho-fd4-section21/evidence/20261129T054205_071031Z/checks.json",
+      "sha256": "82ee4cbaac8b942e32c20592c06720b0797f77fb624f96de662d83e7ff26683e",
+      "bytes": 5058,
+      "original_sha256": "82ee4cbaac8b942e32c20592c06720b0797f77fb624f96de662d83e7ff26683e",
+      "modified_for_sharing": false
+    },
+    {
+      "path": "cases/ho-fd4-section21/evidence/20261129T054205_071031Z/environment.json",
+      "sha256": "948921c609dae0b52050a369afb8e5511fcc799a4eb4db723bfa20a66f33642c",
+      "bytes": 1418,
+      "original_sha256": "39001973ee50d3efd094cd7cb8c240ecf18242d46fc7812f145b4b39a188ae19",
+      "modified_for_sharing": true
+    },
+    {
+      "path": "cases/ho-fd4-section21/evidence/20261129T054205_071031Z/inputs.json",
+      "sha256": "2bf47b3030acf9e197bb75596b1c4dfbef553cfa89425c5bee0c5e59b7d5faa1",
+      "bytes": 962,
+      "original_sha256": "438ee8b9770e6a420902126b4d79af00e094d4922311e4ed25a632c69af19afe",
+      "modified_for_sharing": true
+    },
+    {
+      "path": "cases/ho-fd4-section21/evidence/20261129T054205_071031Z/metrics.csv",
+      "sha256": "9fca32be3f6ae73a9d7ffb10e42fa6fc00f46265e922222b98b225d7e8a4b989",
+      "bytes": 20152,
+      "original_sha256": "9fca32be3f6ae73a9d7ffb10e42fa6fc00f46265e922222b98b225d7e8a4b989",
+      "modified_for_sharing": false
+    },
+    {
+      "path": "cases/ho-fd4-section21/evidence/20261129T054205_071031Z/requirements-lock.txt",
+      "sha256": "440abed837964a62fd90f192937e60ce780794a7a54bdfc0a60a3e574a4fdb8d",
+      "bytes": 247,
+      "original_sha256": "440abed837964a62fd90f192937e60ce780794a7a54bdfc0a60a3e574a4fdb8d",
+      "modified_for_sharing": false
+    },
+    {
+      "path": "cases/ho-fd4-section21/evidence/20261129T054205_071031Z/run-log.txt",
+      "sha256": "bf6c5f4c6d1db60127cd53c0efa3596399eb687d8b21f75d84fc5c6e873edc26",
+      "bytes": 1992,
+      "original_sha256": "bf6c5f4c6d1db60127cd53c0efa3596399eb687d8b21f75d84fc5c6e873edc26",
+      "modified_for_sharing": true
+    },
+    {
+      "path": "cases/ho-fd4-section21/evidence/20261129T054205_071031Z/status.json",
+      "sha256": "3800047585d85d06af72a07f56faa9e215cf2c5354e30346a183ebd2c2f298ef",
+      "bytes": 419,
+      "original_sha256": "82bbcb240e2630e71c5c95ea6e3d9b46f829b94a5c18ac69b6d0d1d894a896d7",
+      "modified_for_sharing": true
+    },
+    {
+      "path": "cases/ho-fd4-section21/evidence/20261129T054205_071031Z/table1-report.md",
+      "sha256": "2e0927622e96ac628f7d03138eee4d646da9f52ffec74c61bc700075ffa67756",
+      "bytes": 2547,
+      "original_sha256": "f742be64bd6bd270255761cfc944cbcc5c10aa51e5c6098b6af2fbd0615cca7b",
+      "modified_for_sharing": true
+    },
+    {
+      "path": "cases/ho-fd4-section21/evidence/20261129T054205_071031Z/table1_comparison.csv",
+      "sha256": "c7c115e4aa49099ff0858d5cd08f68455a031e07455fb915d865ca778f858a61",
+      "bytes": 3334,
+      "original_sha256": "c7c115e4aa49099ff0858d5cd08f68455a031e07455fb915d865ca778f858a61",
+      "modified_for_sharing": false
+    },
+    {
+      "path": "cases/ho-fd4-section21/evidence/20261129T054205_071031Z/task-card.md",
+      "sha256": "9159158d05c117569194f248f884cbeae0ca54b8ac956d057b4babe932cf8eb4",
+      "bytes": 2410,
+      "original_sha256": "22e7053cb06840bc3324bcb9ceb5159e45f4e148a7bd06edb2cbd3f4acde4005",
+      "modified_for_sharing": true
+    }
+  ]
+}

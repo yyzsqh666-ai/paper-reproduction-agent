@@ -1,6 +1,6 @@
 # 跨论文迁移测试任务单
 
-状态为待提供第二篇阶段内论文及目标。当前候选流程版本为 2.0，测试开始前按下方步骤冻结实际版本。
+下一次迁移测试须先确定阶段内的新论文与目标，再冻结本次实际使用的流程和模板。
 
 ## 给 agent 的最小输入
 
@@ -16,7 +16,7 @@
 
 1. 选择不同论文且明确目标。检查它是否为可在资源内执行的小规模线性本征值问题，并识别可用的解析、近似或明确极限参考。普通 SSH 可作候选，须有独立论文材料和目标。
 2. 使用新聊天及隔离案例目录；只提供论文、目标、资源与通用规则，不提供首案例求解代码或结果。记录 agent 是否曾接触此论文、现有代码、答案和旧聊天；无法排除时写“可能污染”，不能称独立盲测。
-3. 在新案例 `records/baseline/` 原样复制 AGENTS.md、workflows/reproduce.md、templates/extraction.md、templates/plan.md 和本任务单。登记开始时间、Codex/模型信息（不可见则写未记录）、文件 SHA256；版本标签不能替代文件哈希。冻结后不覆盖快照。PowerShell 可用 `Get-FileHash -Algorithm SHA256 <文件>`。
+3. 在新案例 `records/baseline/` 原样复制 AGENTS.md、workflows/reproduce.md、templates/task-prompt.md 和本任务单。复用要求冻结旧模板的启动器时，一并复制 templates/extraction.md 和 templates/plan.md。登记开始时间、Codex/模型信息（不可见则写未记录）、文件 SHA256；版本标签不能替代文件哈希。冻结后不覆盖快照。PowerShell 可用 `Get-FileHash -Algorithm SHA256 <文件>`。
 4. 记录初始输入原文、材料哈希和资源限制。首次接触材料前完成冻结；若做不到，明确记录偏离。
 
 ## 测试中与测试后填写

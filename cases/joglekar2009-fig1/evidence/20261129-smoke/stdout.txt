@@ -1,0 +1,4 @@
+Lambda=-10: {'negative_state': 33, 'no_negative_state': 10, 'solver_failed': 0}, peak=4.9281193582, residual=7.26e-16, checks=PASS
+Lambda=-4.5: {'negative_state': 15, 'no_negative_state': 28, 'solver_failed': 0}, peak=1.2401756152, residual=1.11e-15, checks=PASS
+Lambda=-4.1: {'negative_state': 9, 'no_negative_state': 34, 'solver_failed': 0}, peak=0.5490940590, residual=2.22e-16, checks=PASS
+Injected solver failure: solver_failed, RuntimeError: Failed to converge after 1 iterations.

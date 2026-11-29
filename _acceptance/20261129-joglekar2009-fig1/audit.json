@@ -1,0 +1,226 @@
+{
+  "started_utc": "2026-11-29T06:18:55.175415+00:00",
+  "cwd": "<PROJECT_ROOT>",
+  "argv": [
+    "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+    "_acceptance/20261129-joglekar2009-fig1/audit.py"
+  ],
+  "python_version": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "seed": null,
+  "criteria_sha256": "86be5df457e0f7af9e7c513a31fdeedf990325147bddea80030dea4d35dd9706",
+  "audit_script_sha256": "6af1e6e3ac00aec76dd0c6b47f246ce3121bb10c823dfecd788de668c6a7747e",
+  "replay": {
+    "cwd": "<PROJECT_ROOT>\\_acceptance\\20261129-joglekar2009-fig1\\sandbox",
+    "argv": [
+      "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "cases/joglekar2009-fig1/run.py",
+      "--mode",
+      "full",
+      "--out",
+      "rerun"
+    ],
+    "command": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe cases/joglekar2009-fig1/run.py --mode full --out rerun",
+    "exit_code": 0,
+    "product_hashes": {
+      "checks.json": "bed78c9090860ac327f31f251211528b5cdc4888b628ad732e542a8295d9d226",
+      "curves.csv": "1523c3c0d7c7152e94ba9c6b2d319a1ee12729a3e36886ead42768cb5686ed8e",
+      "figure1.png": "d35d308a5d536246e26eb5d73bba5b5f227770f0e033f67c5216db1aec751c67",
+      "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout.txt": "36f8ab87c8dd1d477a33fa63628058d5f7331c5e5320e7f852765a485c74b1a4"
+    },
+    "matches": {
+      "checks.json": true,
+      "curves.csv": true,
+      "figure1.png": true,
+      "stderr.txt": true,
+      "stdout.txt": true
+    },
+    "rows": 6009,
+    "elapsed_seconds": 2.4785836000000927
+  },
+  "exit_code": 0,
+  "archived_evidence": {
+    "preregistered_utc": "2026-11-29T05:58:32.8465265+00:00",
+    "run_starts_utc": {
+      "smoke": "2026-11-29T05:58:42.167894+00:00",
+      "full": "2026-11-29T05:58:53.137087+00:00"
+    },
+    "baseline_preregistered_and_run_hashes_verified": true
+  },
+  "numerical": {
+    "-10": {
+      "counts": {
+        "no_negative_state": 452,
+        "negative_state": 1551
+      },
+      "endpoints": {
+        "left": {
+          "theory": "0.112701665379258311482073460021760038916707829470840917341242",
+          "grid_bracket": [
+            "0.1125",
+            "0.113"
+          ],
+          "grid_midpoint": "0.11275",
+          "grid_abs_error": "0.000048334620741688517926539978239961083292170529159082658758",
+          "archived_refined_midpoint": "0.11270166538088233",
+          "refined_abs_error": "1.624018517926539978239961083292170529159082658758E-12",
+          "refined_bracket": [
+            "0.11270166537724435",
+            "0.11270166538452031"
+          ],
+          "refined_bracket_width": "7.27596E-12"
+        },
+        "right": {
+          "theory": "0.88729833462074168851792653997823996108329217052915908265876",
+          "grid_bracket": [
+            "0.887",
+            "0.8875"
+          ],
+          "grid_midpoint": "0.88725",
+          "grid_abs_error": "0.00004833462074168851792653997823996108329217052915908265876",
+          "archived_refined_midpoint": "0.8872983346191177",
+          "refined_abs_error": "1.62398851792653997823996108329217052915908265876E-12",
+          "refined_bracket": [
+            "0.8872983346227556",
+            "0.8872983346154797"
+          ],
+          "refined_bracket_width": "7.2759E-12"
+        }
+      },
+      "interior": {
+        "p": "0.275",
+        "independent_v": "4.59525765841133629082461540689434212776229726027151676431404",
+        "archived_v": "4.595257658411338",
+        "abs_error": "1.70917538459310565787223770273972848323568596E-15"
+      }
+    },
+    "-4.5": {
+      "counts": {
+        "no_negative_state": 1334,
+        "negative_state": 669
+      },
+      "endpoints": {
+        "left": {
+          "theory": "0.333333333333333333333333333333333333333333333333333333333334",
+          "grid_bracket": [
+            "0.333",
+            "0.3335"
+          ],
+          "grid_midpoint": "0.33325",
+          "grid_abs_error": "0.000083333333333333333333333333333333333333333333333333333334",
+          "archived_refined_midpoint": "0.3333333333321207",
+          "refined_abs_error": "1.212633333333333333333333333333333333333333333334E-12",
+          "refined_bracket": [
+            "0.3333333333284827",
+            "0.33333333333575865"
+          ],
+          "refined_bracket_width": "7.27595E-12"
+        },
+        "right": {
+          "theory": "0.666666666666666666666666666666666666666666666666666666666665",
+          "grid_bracket": [
+            "0.6665",
+            "0.667"
+          ],
+          "grid_midpoint": "0.66675",
+          "grid_abs_error": "0.000083333333333333333333333333333333333333333333333333333335",
+          "archived_refined_midpoint": "0.6666666666678793",
+          "refined_abs_error": "1.212633333333333333333333333333333333333333333335E-12",
+          "refined_bracket": [
+            "0.6666666666715173",
+            "0.6666666666642413"
+          ],
+          "refined_bracket_width": "7.2760E-12"
+        }
+      },
+      "interior": {
+        "p": "0.375",
+        "independent_v": "0.842462124197610228168244019482538421936430906248300254557475",
+        "archived_v": "0.8424621241976095",
+        "abs_error": "7.28168244019482538421936430906248300254557475E-16"
+      }
+    },
+    "-4.1": {
+      "counts": {
+        "no_negative_state": 1688,
+        "negative_state": 315
+      },
+      "endpoints": {
+        "left": {
+          "theory": "0.421913119055696967237948564943636423603409510577792452615496",
+          "grid_bracket": [
+            "0.4215",
+            "0.422"
+          ],
+          "grid_midpoint": "0.42175",
+          "grid_abs_error": "0.000163119055696967237948564943636423603409510577792452615496",
+          "archived_refined_midpoint": "0.42191311905844486",
+          "refined_abs_error": "2.747892762051435056363576396590489422207547384504E-12",
+          "refined_bracket": [
+            "0.4219131190548069",
+            "0.42191311906208284"
+          ],
+          "refined_bracket_width": "7.27594E-12"
+        },
+        "right": {
+          "theory": "0.578086880944303032762051435056363576396590489422207547384505",
+          "grid_bracket": [
+            "0.578",
+            "0.5785"
+          ],
+          "grid_midpoint": "0.57825",
+          "grid_abs_error": "0.000163119055696967237948564943636423603409510577792452615495",
+          "archived_refined_midpoint": "0.5780868809415551",
+          "refined_abs_error": "2.747932762051435056363576396590489422207547384505E-12",
+          "refined_bracket": [
+            "0.5780868809451931",
+            "0.5780868809379172"
+          ],
+          "refined_bracket_width": "7.2759E-12"
+        }
+      },
+      "interior": {
+        "p": "0.475",
+        "independent_v": "0.520721934892079902441358078781468160778633076505780572198985",
+        "archived_v": "0.520721934892078",
+        "abs_error": "1.902441358078781468160778633076505780572198985E-15"
+      }
+    }
+  },
+  "classification_probes": {
+    "zero_energy_at_critical_strength": {
+      "p": 0.5,
+      "state": "no_negative_state",
+      "kappa_a": null,
+      "energy_over_e0": null,
+      "relative_residual": null,
+      "error": ""
+    },
+    "below_threshold": {
+      "p": 0.4,
+      "state": "no_negative_state",
+      "kappa_a": null,
+      "energy_over_e0": null,
+      "relative_residual": null,
+      "error": ""
+    },
+    "forced_iteration_failure": {
+      "p": 0.5,
+      "state": "solver_failed",
+      "kappa_a": null,
+      "energy_over_e0": null,
+      "relative_residual": null,
+      "error": "RuntimeError: Failed to converge after 1 iterations."
+    },
+    "solver_returns_spurious_zero": {
+      "p": 0.5,
+      "state": "solver_failed",
+      "kappa_a": null,
+      "energy_over_e0": null,
+      "relative_residual": null,
+      "error": "ValueError: Invalid negative-energy root q=0.0, residual=1.5"
+    }
+  },
+  "original_files_unchanged": true,
+  "ended_utc": "2026-11-29T06:18:59.198488+00:00"
+}

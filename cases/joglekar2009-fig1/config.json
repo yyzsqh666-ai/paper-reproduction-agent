@@ -1,0 +1,20 @@
+{
+  "lambdas": [-10, -4.5, -4.1],
+  "intervals": {"smoke": 40, "full": 2000},
+  "edge_sample_offset": 1e-7,
+  "root_xtol": 1e-13,
+  "root_maxiter": 100,
+  "transition_bracket_max": 1e-11,
+  "shooting_rtol": 1e-11,
+  "shooting_atol": 1e-13,
+  "shooting_energy_offset": 1e-6,
+  "shooting_positions": [0.02, 0.2, 0.4, 0.45, 0.5, 0.55, 0.6, 0.8, 0.98],
+  "tolerances": {
+    "relative_residual": 1e-11,
+    "critical_position": 1e-9,
+    "shooting_bracket_width": 5e-7,
+    "energy": 2e-8,
+    "reflection_kappa_a": 1e-10,
+    "critical_wall_amplitude": 1e-11
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "frozen_utc": "2026-11-29T05:51:59.0180911+00:00",
+  "tool": "Codex desktop",
+  "model": "Exact model ID unavailable in task context",
+  "source_url": "https://arxiv.org/pdf/0901.3155v2",
+  "initial_lookup": "Versioned URL returned web cache miss. Unversioned PDF browser result exposed the v2 header and opening lines before this snapshot. Detailed equations, parameters and figure read after the snapshot.",
+  "potential_contamination": "Prior model exposure cannot be excluded. No prior case code or answer used. This run is a transfer test.",
+  "authorization": "Acquire original PDF, write and run Python in this case. No special hardware or budget supplied.",
+  "sha256": {
+    "AGENTS.md": "a75c892dac290630cc6090e0e0f35e0b82ae2c80b7d54405123061903e0cb8bc",
+    "workflows/reproduce.md": "b9351c568b4d9f282bd0b837af53efb92a62a449700f3476a169f2e6e364dbc6",
+    "templates/task-prompt.md": "dc4bee1133f58576a576c829d05cef426f6b36841be736709b1191e31edbeffd",
+    "templates/transfer-test.md": "0fa3c352ebf75a4272535efb0b79ca98b415ade1da96da3922b8db6cd9e7ec72"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "registered_utc": "2026-11-29T05:58:32.8465265+00:00",
+  "numerical_runs_started": 0,
+  "sha256": {
+    "plan.md": "32c30db3ba8afb4707beda5863ceb6fa26f0ac3f2ffbdfa33f2298d889dd47fb",
+    "config.json": "d961f5f53a9f7af4d6800ee2bdca726d4cc536dff6953be1f2933699d4124dc8",
+    "verification.md": "2e2b47b2dfe8c0322e7df3123ce36407d763cf96bd4ed1ffdddbb457d09e7e69",
+    "extraction.md": "dedb57272bf3410f2838a1dd733be5616df10d202de8128b3318912bd41fb6d0",
+    "run.py": "403c23651a54f6138366cf0b1f7d3770e1d07486f1499614549af9b503e4261e",
+    "requirements-lock.txt": "cd1b553d438faf5cf0020b4d2347d2d0d7d45cb09e57bdd4cfb0dd68cb302cca",
+    "source/paper.pdf": "e8833b693c2b00e268a5c08c6aa18a12e249466b0fcdddb73457a238b603a8de",
+    "records/baseline/request.md": "0d5d3c432ffaf9cbad61eb5bd36e110742174bb35c68ff804b99b01ffbeef5a9"
+  }
+}

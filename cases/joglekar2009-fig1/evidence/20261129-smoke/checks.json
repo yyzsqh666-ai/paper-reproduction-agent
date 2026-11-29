@@ -1,0 +1,392 @@
+{
+  "passed": true,
+  "groups": [
+    {
+      "lambda": -10,
+      "counts": {
+        "negative_state": 33,
+        "no_negative_state": 10,
+        "solver_failed": 0
+      },
+      "peak_kappa_a": 4.928119358173284,
+      "max_relative_residual": 7.257444758671703e-16,
+      "max_reflection_error": 4.440892098500626e-15,
+      "endpoints": {
+        "left": {
+          "analytic_p": 0.1127016653792583,
+          "curve_p": 0.11270166538088233,
+          "curve_absolute_error": 1.624034240421679e-12,
+          "curve_outside_p": 0.11270166537724435,
+          "curve_inside_p": 0.11270166538452031,
+          "curve_bracket_width": 7.275957614183426e-12,
+          "shooting_zero_p": 0.11270166537925824,
+          "shooting_absolute_error": 5.551115123125783e-17,
+          "shooting_positive_energy_p": 0.11270166107594341,
+          "shooting_negative_energy_p": 0.1127016696825731,
+          "shooting_bracket_width": 8.606629686713774e-09
+        },
+        "right": {
+          "analytic_p": 0.8872983346207417,
+          "curve_p": 0.8872983346191177,
+          "curve_absolute_error": 1.624034240421679e-12,
+          "curve_outside_p": 0.8872983346227556,
+          "curve_inside_p": 0.8872983346154797,
+          "curve_bracket_width": 7.275957614183426e-12,
+          "shooting_zero_p": 0.8872983346207418,
+          "shooting_absolute_error": 1.1102230246251565e-16,
+          "shooting_positive_energy_p": 0.8872983389240565,
+          "shooting_negative_energy_p": 0.8872983303174269,
+          "shooting_bracket_width": 8.606629631202622e-09
+        }
+      },
+      "shooting_energy_comparisons": [
+        {
+          "p": 0.02,
+          "shooting_energy_over_e0": 9.771841331254725,
+          "curve_state": "no_negative_state",
+          "curve_energy_over_e0": null,
+          "absolute_error": null,
+          "sign_agrees": true
+        },
+        {
+          "p": 0.2,
+          "shooting_energy_over_e0": -15.799131719998494,
+          "curve_state": "negative_state",
+          "curve_energy_over_e0": -15.79913172001952,
+          "absolute_error": 2.1026735907980765e-11,
+          "sign_agrees": true
+        },
+        {
+          "p": 0.4,
+          "shooting_energy_over_e0": -23.87332328705086,
+          "curve_state": "negative_state",
+          "curve_energy_over_e0": -23.873323287054987,
+          "absolute_error": 4.128253294766182e-12,
+          "sign_agrees": true
+        },
+        {
+          "p": 0.45,
+          "shooting_energy_over_e0": -24.19065379577881,
+          "curve_state": "negative_state",
+          "curve_energy_over_e0": -24.190653795781973,
+          "absolute_error": 3.161915174132446e-12,
+          "sign_agrees": true
+        },
+        {
+          "p": 0.5,
+          "shooting_energy_over_e0": -24.28636040839959,
+          "curve_state": "negative_state",
+          "curve_energy_over_e0": -24.286360408402256,
+          "absolute_error": 2.6645352591003757e-12,
+          "sign_agrees": true
+        },
+        {
+          "p": 0.55,
+          "shooting_energy_over_e0": -24.19065379577931,
+          "curve_state": "negative_state",
+          "curve_energy_over_e0": -24.190653795781948,
+          "absolute_error": 2.639666263348772e-12,
+          "sign_agrees": true
+        },
+        {
+          "p": 0.6,
+          "shooting_energy_over_e0": -23.873323287051914,
+          "curve_state": "negative_state",
+          "curve_energy_over_e0": -23.873323287055,
+          "absolute_error": 3.0873081868776353e-12,
+          "sign_agrees": true
+        },
+        {
+          "p": 0.8,
+          "shooting_energy_over_e0": -15.799131720007756,
+          "curve_state": "negative_state",
+          "curve_energy_over_e0": -15.799131720019506,
+          "absolute_error": 1.1750600492632657e-11,
+          "sign_agrees": true
+        },
+        {
+          "p": 0.98,
+          "shooting_energy_over_e0": 9.771841331254873,
+          "curve_state": "no_negative_state",
+          "curve_energy_over_e0": null,
+          "absolute_error": null,
+          "sign_agrees": true
+        }
+      ],
+      "checks": {
+        "curve_valid": true,
+        "residual": true,
+        "reflection": true,
+        "left_transition": true,
+        "left_shooting": true,
+        "right_transition": true,
+        "right_shooting": true,
+        "shooting_energy": true
+      }
+    },
+    {
+      "lambda": -4.5,
+      "counts": {
+        "negative_state": 15,
+        "no_negative_state": 28,
+        "solver_failed": 0
+      },
+      "peak_kappa_a": 1.2401756152338435,
+      "max_relative_residual": 1.1102226499160418e-15,
+      "max_reflection_error": 1.9984014443252818e-15,
+      "endpoints": {
+        "left": {
+          "analytic_p": 0.33333333333333326,
+          "curve_p": 0.3333333333321207,
+          "curve_absolute_error": 1.212585587495596e-12,
+          "curve_outside_p": 0.3333333333284827,
+          "curve_inside_p": 0.33333333333575865,
+          "curve_bracket_width": 7.275957614183426e-12,
+          "shooting_zero_p": 0.3333333333333331,
+          "shooting_absolute_error": 1.6653345369377348e-16,
+          "shooting_positive_energy_p": 0.3333332839506273,
+          "shooting_negative_energy_p": 0.33333338271605883,
+          "shooting_bracket_width": 9.876543155540318e-08
+        },
+        "right": {
+          "analytic_p": 0.6666666666666667,
+          "curve_p": 0.6666666666678793,
+          "curve_absolute_error": 1.212585587495596e-12,
+          "curve_outside_p": 0.6666666666715173,
+          "curve_inside_p": 0.6666666666642413,
+          "curve_bracket_width": 7.275957614183426e-12,
+          "shooting_zero_p": 0.6666666666666673,
+          "shooting_absolute_error": 5.551115123125783e-16,
+          "shooting_positive_energy_p": 0.666666716049373,
+          "shooting_negative_energy_p": 0.6666666172839409,
+          "shooting_bracket_width": 9.876543205500354e-08
+        }
+      },
+      "shooting_energy_comparisons": [
+        {
+          "p": 0.02,
+          "shooting_energy_over_e0": 9.830736738412806,
+          "curve_state": "no_negative_state",
+          "curve_energy_over_e0": null,
+          "absolute_error": null,
+          "sign_agrees": true
+        },
+        {
+          "p": 0.2,
+          "shooting_energy_over_e0": 4.354202310492074,
+          "curve_state": "no_negative_state",
+          "curve_energy_over_e0": null,
+          "absolute_error": null,
+          "sign_agrees": true
+        },
+        {
+          "p": 0.4,
+          "shooting_energy_over_e0": -1.018804004878298,
+          "curve_state": "negative_state",
+          "curve_energy_over_e0": -1.018804004884829,
+          "absolute_error": 6.530997964659946e-12,
+          "sign_agrees": true
+        },
+        {
+          "p": 0.45,
+          "shooting_energy_over_e0": -1.4118222411991106,
+          "curve_state": "negative_state",
+          "curve_energy_over_e0": -1.4118222412043524,
+          "absolute_error": 5.241806988465214e-12,
+          "sign_agrees": true
+        },
+        {
+          "p": 0.5,
+          "shooting_energy_over_e0": -1.5380355566146107,
+          "curve_state": "negative_state",
+          "curve_energy_over_e0": -1.5380355566206423,
+          "absolute_error": 6.0316196481835505e-12,
+          "sign_agrees": true
+        },
+        {
+          "p": 0.55,
+          "shooting_energy_over_e0": -1.4118222411970536,
+          "curve_state": "negative_state",
+          "curve_energy_over_e0": -1.4118222412043535,
+          "absolute_error": 7.29993843151533e-12,
+          "sign_agrees": true
+        },
+        {
+          "p": 0.6,
+          "shooting_energy_over_e0": -1.0188040048797953,
+          "curve_state": "negative_state",
+          "curve_energy_over_e0": -1.0188040048848284,
+          "absolute_error": 5.033085059835685e-12,
+          "sign_agrees": true
+        },
+        {
+          "p": 0.8,
+          "shooting_energy_over_e0": 4.354202310494092,
+          "curve_state": "no_negative_state",
+          "curve_energy_over_e0": null,
+          "absolute_error": null,
+          "sign_agrees": true
+        },
+        {
+          "p": 0.98,
+          "shooting_energy_over_e0": 9.830736738412952,
+          "curve_state": "no_negative_state",
+          "curve_energy_over_e0": null,
+          "absolute_error": null,
+          "sign_agrees": true
+        }
+      ],
+      "checks": {
+        "curve_valid": true,
+        "residual": true,
+        "reflection": true,
+        "left_transition": true,
+        "left_shooting": true,
+        "right_transition": true,
+        "right_shooting": true,
+        "shooting_energy": true
+      }
+    },
+    {
+      "lambda": -4.1,
+      "counts": {
+        "negative_state": 9,
+        "no_negative_state": 34,
+        "solver_failed": 0
+      },
+      "peak_kappa_a": 0.5490940590318902,
+      "max_relative_residual": 2.2204457577671944e-16,
+      "max_reflection_error": 2.095545958979983e-14,
+      "endpoints": {
+        "left": {
+          "analytic_p": 0.4219131190556971,
+          "curve_p": 0.42191311905844486,
+          "curve_absolute_error": 2.747746474796031e-12,
+          "curve_outside_p": 0.4219131190548069,
+          "curve_inside_p": 0.42191311906208284,
+          "curve_bracket_width": 7.275957614183426e-12,
+          "shooting_zero_p": 0.42191311905571616,
+          "shooting_absolute_error": 1.9040324872321435e-14,
+          "shooting_positive_energy_p": 0.4219129920852903,
+          "shooting_negative_energy_p": 0.42191324602636615,
+          "shooting_bracket_width": 2.539410758339855e-07
+        },
+        "right": {
+          "analytic_p": 0.5780868809443029,
+          "curve_p": 0.5780868809415551,
+          "curve_absolute_error": 2.7478019859472624e-12,
+          "curve_outside_p": 0.5780868809451931,
+          "curve_inside_p": 0.5780868809379172,
+          "curve_bracket_width": 7.275957614183426e-12,
+          "shooting_zero_p": 0.578086880944283,
+          "shooting_absolute_error": 1.9984014443252818e-14,
+          "shooting_positive_energy_p": 0.5780870079147096,
+          "shooting_negative_energy_p": 0.5780867539736332,
+          "shooting_bracket_width": 2.53941076389097e-07
+        }
+      },
+      "shooting_energy_comparisons": [
+        {
+          "p": 0.02,
+          "shooting_energy_over_e0": 9.834489261038804,
+          "curve_state": "no_negative_state",
+          "curve_energy_over_e0": null,
+          "absolute_error": null,
+          "sign_agrees": true
+        },
+        {
+          "p": 0.2,
+          "shooting_energy_over_e0": 5.122980691638456,
+          "curve_state": "no_negative_state",
+          "curve_energy_over_e0": null,
+          "absolute_error": null,
+          "sign_agrees": true
+        },
+        {
+          "p": 0.4,
+          "shooting_energy_over_e0": 0.19925443990098335,
+          "curve_state": "no_negative_state",
+          "curve_energy_over_e0": null,
+          "absolute_error": null,
+          "sign_agrees": true
+        },
+        {
+          "p": 0.45,
+          "shooting_energy_over_e0": -0.17933748552001988,
+          "curve_state": "negative_state",
+          "curve_energy_over_e0": -0.17933748552010406,
+          "absolute_error": 8.41826608422025e-14,
+          "sign_agrees": true
+        },
+        {
+          "p": 0.5,
+          "shooting_energy_over_e0": -0.30150428566274573,
+          "curve_state": "negative_state",
+          "curve_energy_over_e0": -0.30150428566411697,
+          "absolute_error": 1.3712364577145308e-12,
+          "sign_agrees": true
+        },
+        {
+          "p": 0.55,
+          "shooting_energy_over_e0": -0.17933748551970177,
+          "curve_state": "negative_state",
+          "curve_energy_over_e0": -0.17933748552010037,
+          "absolute_error": 3.9859782141604683e-13,
+          "sign_agrees": true
+        },
+        {
+          "p": 0.6,
+          "shooting_energy_over_e0": 0.19925443990232103,
+          "curve_state": "no_negative_state",
+          "curve_energy_over_e0": null,
+          "absolute_error": null,
+          "sign_agrees": true
+        },
+        {
+          "p": 0.8,
+          "shooting_energy_over_e0": 5.122980691638624,
+          "curve_state": "no_negative_state",
+          "curve_energy_over_e0": null,
+          "absolute_error": null,
+          "sign_agrees": true
+        },
+        {
+          "p": 0.98,
+          "shooting_energy_over_e0": 9.834489261038946,
+          "curve_state": "no_negative_state",
+          "curve_energy_over_e0": null,
+          "absolute_error": null,
+          "sign_agrees": true
+        }
+      ],
+      "checks": {
+        "curve_valid": true,
+        "residual": true,
+        "reflection": true,
+        "left_transition": true,
+        "left_shooting": true,
+        "right_transition": true,
+        "right_shooting": true,
+        "shooting_energy": true
+      }
+    }
+  ],
+  "zero_energy_special_case": {
+    "g": 4,
+    "p": 0.5,
+    "curve_state": "no_negative_state",
+    "shooting_zero_wall_amplitude": -1.1102230246251565e-16,
+    "passed": true
+  },
+  "injected_failure_probe": {
+    "g": 10,
+    "p": 0.5,
+    "root_maxiter": 1,
+    "state": "solver_failed",
+    "kappa_a": null,
+    "energy_over_e0": null,
+    "relative_residual": null,
+    "error": "RuntimeError: Failed to converge after 1 iterations.",
+    "passed": true
+  }
+}

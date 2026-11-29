@@ -1,0 +1,3 @@
+Lambda=-10: {'negative_state': 1551, 'no_negative_state': 452, 'solver_failed': 0}, peak=4.9281193582, residual=7.53e-16, checks=PASS
+Lambda=-4.5: {'negative_state': 669, 'no_negative_state': 1334, 'solver_failed': 0}, peak=1.2401756152, residual=1.11e-15, checks=PASS
+Lambda=-4.1: {'negative_state': 315, 'no_negative_state': 1688, 'solver_failed': 0}, peak=0.5490940590, residual=1.98e-15, checks=PASS

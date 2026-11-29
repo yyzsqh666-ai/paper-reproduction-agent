@@ -1,0 +1,229 @@
+{
+  "scope": "精选证据。含绝对路径的记录使用 <PROJECT_ROOT>，报告链接适配发布目录。科学输出保留原字节。",
+  "files": [
+    {
+      "path": "_acceptance/20261129-joglekar2009-fig1/audit.json",
+      "sha256": "ff46cc3454a9cc40d25567afe35a855aff8eab0361aba53485582b3d941a34ca",
+      "bytes": 7980,
+      "original_sha256": "b66ca5ffc5a4215dfae2f105735eb281f4045d652350fce6c56b18cda2503737",
+      "modified_for_sharing": true
+    },
+    {
+      "path": "_acceptance/20261129-joglekar2009-fig1/audit.py",
+      "sha256": "6af1e6e3ac00aec76dd0c6b47f246ce3121bb10c823dfecd788de668c6a7747e",
+      "bytes": 10691,
+      "original_sha256": "6af1e6e3ac00aec76dd0c6b47f246ce3121bb10c823dfecd788de668c6a7747e",
+      "modified_for_sharing": false
+    },
+    {
+      "path": "_acceptance/20261129-joglekar2009-fig1/criteria.md",
+      "sha256": "86be5df457e0f7af9e7c513a31fdeedf990325147bddea80030dea4d35dd9706",
+      "bytes": 1915,
+      "original_sha256": "86be5df457e0f7af9e7c513a31fdeedf990325147bddea80030dea4d35dd9706",
+      "modified_for_sharing": false
+    },
+    {
+      "path": "_acceptance/20261129-joglekar2009-fig1/evidence/replay-run.json",
+      "sha256": "2713c85ba1509c1e4d096bffe4e5d43fa1b5b51c3052b4202a09aef8c4799e11",
+      "bytes": 3875,
+      "original_sha256": "dca3e88d36b73238d7202de3ca6b4f46ef3a248ca34262921a5fa82613ff17d4",
+      "modified_for_sharing": true
+    },
+    {
+      "path": "_acceptance/20261129-joglekar2009-fig1/original-file-hashes.json",
+      "sha256": "afb11a71b5efe4792e06294571fa1cb9976902d0d31d63a476ea286412af1749",
+      "bytes": 7982,
+      "original_sha256": "afb11a71b5efe4792e06294571fa1cb9976902d0d31d63a476ea286412af1749",
+      "modified_for_sharing": false
+    },
+    {
+      "path": "_acceptance/20261129-joglekar2009-fig1/report.md",
+      "sha256": "1684942d9c290203cd60477340270c1b2931037b9f0c612398c775ec6baab9a5",
+      "bytes": 4859,
+      "original_sha256": "3cbc9ba8ca918bcec285a13da868699d0572fdcdf43e5129c174dee0b81eac29",
+      "modified_for_sharing": true
+    },
+    {
+      "path": "cases/joglekar2009-fig1/config.json",
+      "sha256": "d961f5f53a9f7af4d6800ee2bdca726d4cc536dff6953be1f2933699d4124dc8",
+      "bytes": 562,
+      "original_sha256": "d961f5f53a9f7af4d6800ee2bdca726d4cc536dff6953be1f2933699d4124dc8",
+      "modified_for_sharing": false
+    },
+    {
+      "path": "cases/joglekar2009-fig1/evidence/20261129-full/checks.json",
+      "sha256": "bed78c9090860ac327f31f251211528b5cdc4888b628ad732e542a8295d9d226",
+      "bytes": 13426,
+      "original_sha256": "bed78c9090860ac327f31f251211528b5cdc4888b628ad732e542a8295d9d226",
+      "modified_for_sharing": false
+    },
+    {
+      "path": "cases/joglekar2009-fig1/evidence/20261129-full/curves.csv",
+      "sha256": "1523c3c0d7c7152e94ba9c6b2d319a1ee12729a3e36886ead42768cb5686ed8e",
+      "bytes": 361994,
+      "original_sha256": "1523c3c0d7c7152e94ba9c6b2d319a1ee12729a3e36886ead42768cb5686ed8e",
+      "modified_for_sharing": false
+    },
+    {
+      "path": "cases/joglekar2009-fig1/evidence/20261129-full/figure1.png",
+      "sha256": "d35d308a5d536246e26eb5d73bba5b5f227770f0e033f67c5216db1aec751c67",
+      "bytes": 65514,
+      "original_sha256": "d35d308a5d536246e26eb5d73bba5b5f227770f0e033f67c5216db1aec751c67",
+      "modified_for_sharing": false
+    },
+    {
+      "path": "cases/joglekar2009-fig1/evidence/20261129-full/run.json",
+      "sha256": "e4a249db5c6b4ba62bfce25362234a811d8fcbbe1ffe229d5a59e0e422a6ddda",
+      "bytes": 3906,
+      "original_sha256": "c5d0750fb48d704ad2872766a4029a2925f58c6a1ab39716b624ebea5dd034a0",
+      "modified_for_sharing": true
+    },
+    {
+      "path": "cases/joglekar2009-fig1/evidence/20261129-full/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "modified_for_sharing": false
+    },
+    {
+      "path": "cases/joglekar2009-fig1/evidence/20261129-full/stdout.txt",
+      "sha256": "36f8ab87c8dd1d477a33fa63628058d5f7331c5e5320e7f852765a485c74b1a4",
+      "bytes": 407,
+      "original_sha256": "36f8ab87c8dd1d477a33fa63628058d5f7331c5e5320e7f852765a485c74b1a4",
+      "modified_for_sharing": false
+    },
+    {
+      "path": "cases/joglekar2009-fig1/evidence/20261129-smoke/checks.json",
+      "sha256": "e003652d8680f0f1fccd27277032d266c3cb5cef664d57f279c1c5ac3cd61887",
+      "bytes": 13675,
+      "original_sha256": "e003652d8680f0f1fccd27277032d266c3cb5cef664d57f279c1c5ac3cd61887",
+      "modified_for_sharing": false
+    },
+    {
+      "path": "cases/joglekar2009-fig1/evidence/20261129-smoke/curves.csv",
+      "sha256": "4287c9bc2c92e37b0f6cfe8a8e0845d981d182e34155b7852c3bfcedceea8645",
+      "bytes": 7929,
+      "original_sha256": "4287c9bc2c92e37b0f6cfe8a8e0845d981d182e34155b7852c3bfcedceea8645",
+      "modified_for_sharing": false
+    },
+    {
+      "path": "cases/joglekar2009-fig1/evidence/20261129-smoke/run.json",
+      "sha256": "8536d80c384600934c5762be5b9aeb6faaea17dbb9927b41d1dc31bcf3bbfb8a",
+      "bytes": 3777,
+      "original_sha256": "68a23ce05e3e9c13c22fd2395b68fb419c340b6bd0da09bf1d9106e805a4785d",
+      "modified_for_sharing": true
+    },
+    {
+      "path": "cases/joglekar2009-fig1/evidence/20261129-smoke/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "modified_for_sharing": false
+    },
+    {
+      "path": "cases/joglekar2009-fig1/evidence/20261129-smoke/stdout.txt",
+      "sha256": "0bf8dda19651539778e51c22fa0524c150b9ef4f422f1c6c6cd6aa2eb7247ad0",
+      "bytes": 491,
+      "original_sha256": "0bf8dda19651539778e51c22fa0524c150b9ef4f422f1c6c6cd6aa2eb7247ad0",
+      "modified_for_sharing": false
+    },
+    {
+      "path": "cases/joglekar2009-fig1/extraction.md",
+      "sha256": "dedb57272bf3410f2838a1dd733be5616df10d202de8128b3318912bd41fb6d0",
+      "bytes": 2670,
+      "original_sha256": "dedb57272bf3410f2838a1dd733be5616df10d202de8128b3318912bd41fb6d0",
+      "modified_for_sharing": false
+    },
+    {
+      "path": "cases/joglekar2009-fig1/plan.md",
+      "sha256": "32c30db3ba8afb4707beda5863ceb6fa26f0ac3f2ffbdfa33f2298d889dd47fb",
+      "bytes": 4009,
+      "original_sha256": "32c30db3ba8afb4707beda5863ceb6fa26f0ac3f2ffbdfa33f2298d889dd47fb",
+      "modified_for_sharing": false
+    },
+    {
+      "path": "cases/joglekar2009-fig1/records/baseline/AGENTS.md",
+      "sha256": "a75c892dac290630cc6090e0e0f35e0b82ae2c80b7d54405123061903e0cb8bc",
+      "bytes": 2448,
+      "original_sha256": "a75c892dac290630cc6090e0e0f35e0b82ae2c80b7d54405123061903e0cb8bc",
+      "modified_for_sharing": false
+    },
+    {
+      "path": "cases/joglekar2009-fig1/records/baseline/record.json",
+      "sha256": "6919b4fd8f67b046ca1e33b2d7fd325e2d32764b046d689bf6aa1db9ca1f7358",
+      "bytes": 1089,
+      "original_sha256": "6919b4fd8f67b046ca1e33b2d7fd325e2d32764b046d689bf6aa1db9ca1f7358",
+      "modified_for_sharing": false
+    },
+    {
+      "path": "cases/joglekar2009-fig1/records/baseline/reproduce.md",
+      "sha256": "b9351c568b4d9f282bd0b837af53efb92a62a449700f3476a169f2e6e364dbc6",
+      "bytes": 2514,
+      "original_sha256": "b9351c568b4d9f282bd0b837af53efb92a62a449700f3476a169f2e6e364dbc6",
+      "modified_for_sharing": false
+    },
+    {
+      "path": "cases/joglekar2009-fig1/records/baseline/task-prompt.md",
+      "sha256": "dc4bee1133f58576a576c829d05cef426f6b36841be736709b1191e31edbeffd",
+      "bytes": 2418,
+      "original_sha256": "dc4bee1133f58576a576c829d05cef426f6b36841be736709b1191e31edbeffd",
+      "modified_for_sharing": false
+    },
+    {
+      "path": "cases/joglekar2009-fig1/records/baseline/transfer-test.md",
+      "sha256": "0fa3c352ebf75a4272535efb0b79ca98b415ade1da96da3922b8db6cd9e7ec72",
+      "bytes": 2989,
+      "original_sha256": "0fa3c352ebf75a4272535efb0b79ca98b415ade1da96da3922b8db6cd9e7ec72",
+      "modified_for_sharing": false
+    },
+    {
+      "path": "cases/joglekar2009-fig1/records/pre-run.json",
+      "sha256": "474970ac5c491e435062595ebd6e725de1e3cbf29b37d5a7859f038035ae01f6",
+      "bytes": 845,
+      "original_sha256": "474970ac5c491e435062595ebd6e725de1e3cbf29b37d5a7859f038035ae01f6",
+      "modified_for_sharing": false
+    },
+    {
+      "path": "cases/joglekar2009-fig1/records/rerun-check.json",
+      "sha256": "8b0c020998c9c286dc0da35789da5814950a4d11b2ce1548d167f84012687a3f",
+      "bytes": 1463,
+      "original_sha256": "771a9aef78491b1ec7cb0dcc23c54f192cf621713296cac74150c5986e54ad55",
+      "modified_for_sharing": true
+    },
+    {
+      "path": "cases/joglekar2009-fig1/records/source.md",
+      "sha256": "372b9a943875e39d9d90c57672cd4042aeb89af4fc74d6a675bf3f8cab37b4bf",
+      "bytes": 1052,
+      "original_sha256": "372b9a943875e39d9d90c57672cd4042aeb89af4fc74d6a675bf3f8cab37b4bf",
+      "modified_for_sharing": false
+    },
+    {
+      "path": "cases/joglekar2009-fig1/report.md",
+      "sha256": "96eeb468c2c2ba294aef642d8fb9fca9906e932b85b0c9c228e47a0e93568f05",
+      "bytes": 5314,
+      "original_sha256": "a9c2ac5861f48878a107ac2adb63bb6638d5119bba82be8da700b26d5553067a",
+      "modified_for_sharing": true
+    },
+    {
+      "path": "cases/joglekar2009-fig1/requirements-lock.txt",
+      "sha256": "cd1b553d438faf5cf0020b4d2347d2d0d7d45cb09e57bdd4cfb0dd68cb302cca",
+      "bytes": 197,
+      "original_sha256": "cd1b553d438faf5cf0020b4d2347d2d0d7d45cb09e57bdd4cfb0dd68cb302cca",
+      "modified_for_sharing": false
+    },
+    {
+      "path": "cases/joglekar2009-fig1/run.py",
+      "sha256": "403c23651a54f6138366cf0b1f7d3770e1d07486f1499614549af9b503e4261e",
+      "bytes": 12971,
+      "original_sha256": "403c23651a54f6138366cf0b1f7d3770e1d07486f1499614549af9b503e4261e",
+      "modified_for_sharing": false
+    },
+    {
+      "path": "cases/joglekar2009-fig1/verification.md",
+      "sha256": "2e2b47b2dfe8c0322e7df3123ce36407d763cf96bd4ed1ffdddbb457d09e7e69",
+      "bytes": 1994,
+      "original_sha256": "2e2b47b2dfe8c0322e7df3123ce36407d763cf96bd4ed1ffdddbb457d09e7e69",
+      "modified_for_sharing": false
+    }
+  ]
+}
