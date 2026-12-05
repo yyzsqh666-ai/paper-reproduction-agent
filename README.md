@@ -1,5 +1,7 @@
 # 论文复现 · 简单量子模型
 
+从论文检索、人工确认到 v1 交接与数值验收的完整示例见 [双 Agent 科研工作流](https://github.com/yyzsqh666-ai/dual-agent-research-workflow)。复现侧的已登记案例入口见 [v1 接入说明](INTEGRATION_GUIDE.md)。
+
 用 Python 复现论文中的一个小规模线性本征值结果。默认演示复算一维谐振子的能级。[原文] 目标数据见《四阶精度差分法解定态薛定谔方程》§2.1 表 1（PDF 页序 3／印刷 60 页）。[原文放置说明](cases/ho-fd4-section21/source/README.md)
 
 [任务示例](templates/task-prompt.md#任务示例一维谐振子表-1) · [运行入口](#2-做计算) · [结果报告](cases/ho-fd4-section21/evidence/20261129T054205_071031Z/table1-report.md)
