@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "type": "reproduction_task",
+  "job_id": "joglekar2009-fig1-example",
+  "mode": "rerun",
+  "case_id": "joglekar2009-fig1",
+  "paper": {
+    "id": "arXiv:0901.3155",
+    "title": "Particle in a box with a δ-function potential: strong and weak coupling limits",
+    "version": "v2",
+    "pdf": {
+      "path": "cases/joglekar2009-fig1/source/paper.pdf",
+      "sha256": "e8833b693c2b00e268a5c08c6aa18a12e249466b0fcdddb73457a238b603a8de",
+      "source": {
+        "kind": "https",
+        "reference": "https://arxiv.org/pdf/0901.3155v2"
+      }
+    }
+  },
+  "target": {
+    "kind": "figure",
+    "label": "1",
+    "pdf_page": 6,
+    "printed_page": "6",
+    "quantity": "负能束缚态的无量纲衰减参数 κa 随位置 p=x₀/a 的变化",
+    "scope": "按原案例固定配置复算图 1 的三组无量纲耦合 Λ=-10、-4.5、-4.1"
+  },
+  "selection_note": "[推导] 现有案例已登记负能态存在区间的解析核验和独立打靶检查。作者逐点数组未取得，刊载图按定性趋势比较。",
+  "limits": { "wall_seconds": 120 },
+  "authorization": {
+    "execute_local": true,
+    "network": false,
+    "install_dependencies": false
+  }
+}

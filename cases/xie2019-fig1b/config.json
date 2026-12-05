@@ -1,0 +1,22 @@
+{
+  "case_id": "xie2019-fig1b",
+  "arxiv": "1906.12019",
+  "paper_id": "doi:10.1038/s41534-019-0159-6",
+  "version": "publisher-corrected",
+  "title": "Topological characterizations of an extended Su–Schrieffer–Heeger model",
+  "sha256": "585435eb78be9fe3001ce0ce787a6734d87f2ea33329d4336fcfce8b0b814c9d",
+  "pdf_url": "https://www.nature.com/articles/s41534-019-0159-6.pdf",
+  "pdf_mirror": "https://inspirehep.net/files/dc95b5e1aaf44705a64a10c702689595",
+  "target": {
+    "kind": "figure",
+    "label": "1",
+    "pdf_page": 2,
+    "printed_page": "2",
+    "quantity": "六晶胞开放 SSH4 链的 24 个本征能随 1/γ 的变化",
+    "scope": "仅图 1(b)。使用刊印版式 (1)，固定 t_b=t_c=t_d=2π×1 kHz，扫描 t_a。"
+  },
+  "cells": 6,
+  "intervals": 400,
+  "figure": {"x_zero": 46, "x_two": 766, "y_zero": 302.5, "pixels_per_energy": 66.25,
+             "samples": [0.25, 0.5, 1, 1.5, 1.75], "tolerance": 0.08}
+}

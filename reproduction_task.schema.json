@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "论文复现任务 v1",
+  "description": "材料已固化且获得执行授权后，由调度器发给论文复现侧的请求。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "type", "job_id", "mode", "paper", "target", "limits", "authorization"
+  ],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "type": { "const": "reproduction_task" },
+    "job_id": { "$ref": "#/$defs/id" },
+    "mode": { "enum": ["rerun", "new_case"] },
+    "case_id": { "$ref": "#/$defs/id" },
+    "paper": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "version", "pdf"],
+      "properties": {
+        "id": { "$ref": "#/$defs/nonBlank" },
+        "title": { "$ref": "#/$defs/nonBlank" },
+        "version": { "$ref": "#/$defs/nonBlank" },
+        "pdf": { "$ref": "#/$defs/material" }
+      }
+    },
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "label", "pdf_page", "quantity"],
+      "properties": {
+        "kind": { "enum": ["figure", "table", "equation", "section"] },
+        "label": { "$ref": "#/$defs/nonBlank" },
+        "pdf_page": { "type": "integer", "minimum": 1 },
+        "printed_page": { "$ref": "#/$defs/nonBlank" },
+        "quantity": { "$ref": "#/$defs/nonBlank" },
+        "scope": { "$ref": "#/$defs/nonBlank" }
+      }
+    },
+    "supplements": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/material" }
+    },
+    "selection_note": { "$ref": "#/$defs/nonBlank" },
+    "limits": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["wall_seconds"],
+      "properties": {
+        "wall_seconds": { "type": "integer", "minimum": 1 },
+        "memory_bytes": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "authorization": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["execute_local", "network", "install_dependencies"],
+      "properties": {
+        "execute_local": { "const": true },
+        "network": { "const": false },
+        "install_dependencies": { "const": false }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": { "required": ["mode"], "properties": { "mode": { "const": "rerun" } } },
+      "then": { "required": ["case_id"] },
+      "else": { "not": { "required": ["case_id"] } }
+    }
+  ],
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{0,63}(?![\\s\\S])" },
+    "nonBlank": { "type": "string", "pattern": "\\S" },
+    "relativePath": {
+      "type": "string",
+      "pattern": "^[^/\\\\:\\u0000-\\u001f]+(?:/[^/\\\\:\\u0000-\\u001f]+)*(?![\\s\\S])",
+      "not": { "pattern": "(^|/)\\.{1,2}(/|$)" }
+    },
+    "material": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256", "source"],
+      "properties": {
+        "path": { "$ref": "#/$defs/relativePath" },
+        "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$", "minLength": 64, "maxLength": 64 },
+        "source": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind", "reference"],
+          "properties": {
+            "kind": { "enum": ["https", "provided"] },
+            "reference": { "$ref": "#/$defs/nonBlank" }
+          },
+          "if": { "required": ["kind"], "properties": { "kind": { "const": "https" } } },
+          "then": { "properties": { "reference": { "format": "uri", "pattern": "^https://" } } }
+        }
+      }
+    }
+  }
+}

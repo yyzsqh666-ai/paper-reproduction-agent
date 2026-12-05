@@ -1,0 +1,14 @@
+{
+  "intervals": {"smoke": 32, "full": 800},
+  "ring_cells": 32,
+  "energy_tolerance": 1e-12,
+  "coordinate_tolerance": 2e-15,
+  "figure": {
+    "q": [-0.75, -0.5, -0.25, 0.25, 0.5, 0.75],
+    "x_center": 236,
+    "pixels_per_q": 170,
+    "y_zero": 300.5,
+    "pixels_per_energy": 95.5,
+    "energy_tolerance": 0.08
+  }
+}
